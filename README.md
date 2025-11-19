@@ -3,7 +3,7 @@
 > A modern, responsive web design for an online learning platform built using Tailwind CSS and jQuery Slick Carousel.
 
 ## 🌐 Live Demo
-[(Your live link here)](https://lesson-frontend-ui.vercel.app/)
+https://lesson-frontend-ui.vercel.app
 
 ## 📂 Repository
 https://github.com/RHS-Rabbi/Lesson-Frontend-UI
